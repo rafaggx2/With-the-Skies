@@ -1,0 +1,13 @@
+{
+  "itemGroup.withtheskies": "Example Mod Tab",
+  "block.withtheskies.example_block": "Example Block",
+  "item.withtheskies.example_item": "Example Item",
+
+  "withtheskies.configuration.title": "Create: With the Skies Configs",
+  "withtheskies.configuration.section.withtheskies.common.toml": "Create: With the Skies Configs",
+  "withtheskies.configuration.section.withtheskies.common.toml.title": "Create: With the Skies Configs",
+  "withtheskies.configuration.items": "Item List",
+  "withtheskies.configuration.logDirtBlock": "Log Dirt Block",
+  "withtheskies.configuration.magicNumberIntroduction": "Magic Number Text",
+  "withtheskies.configuration.magicNumber": "Magic Number"
+}
